@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👩‍💻 Ms. Krishali Patharia
 
-<!--
-**krishalipatharia/krishalipatharia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Department of Computer Science, GNDU Amritsar  
+- 🎓 **MCA** from GNDU, Amritsar  
+- 🏅 **UGC NET Qualified**  
+- 💻 Passionate about Computer Science, Programming, and Research  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌟 About Me
+Hello! I’m **Ms. Krishali Patharia**, a Computer Science professional from GNDU Amritsar.  
+I enjoy exploring emerging technologies, building projects, and contributing to the developer community.  
+
+---
+
+## 📌 Interests
+- Software Development  
+- Web Applications (Java, JSP, Servlets, Spring)  
+- Data Structures & Algorithms  
+- Artificial Intelligence & Machine Learning  
+- Research in Computer Science  
+
+---
+
+## 📫 Connect with Me
+- ✉️ [Email](mailto:krishalipatharia3@gmail.com)  
+- 💼 [LinkedIn](https://linkedin.com/in/krishali-patharia-360251238)  
+- 🐙 [GitHub](https://github.com/krishalipatharia)  
+
+---
+
+⭐️ *Thank you for visiting my GitHub profile!*  
